@@ -1,5 +1,7 @@
 # Seedance 2.5 ComfyUI
 
+> **Seedance 3.0 API (Seedance 3 API):** the [Seedance 3.0 API developer guide](https://github.com/Anil-matcha/Seedance-3-API) is the place to follow Seedance 3 access through [MuAPI](https://muapi.ai/seedance-3), which currently lists it as coming soon. Get a MuAPI key at [muapi.ai/access-keys](https://muapi.ai/access-keys). Seedance 3.0 Spicy has not been announced; Seedance 2.5 and 2 work today.
+
 ComfyUI custom nodes for the [Seedance 2.5 API](https://github.com/SamurAIGPT/Seedance-2.5-API), delivered through MuAPI.
 
 This pack follows the same workflow pattern as `seedance2-comfyui`: add one API Key node, connect it to a generation node, then connect `video_url` to Save Video and `first_frame` to Preview Image.
