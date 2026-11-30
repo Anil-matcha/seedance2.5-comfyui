@@ -144,3 +144,10 @@ The upstream API repository documents video extension and editing through Seedan
 ## Requirements
 
 Python 3.8+, `requests`, `Pillow`, `numpy`, and `opencv-python`. ComfyUI supplies the installed PyTorch runtime used for IMAGE tensors.
+
+## Seedance 3.0
+
+- [seedance3-comfyui](https://github.com/Anil-matcha/seedance3-comfyui) — Seedance 3.0 ComfyUI nodes
+- [seedance-3-mcp](https://github.com/Anil-matcha/seedance-3-mcp) — Seedance 3.0 MCP server
+- [n8n-nodes-seedance3](https://github.com/Anil-matcha/n8n-nodes-seedance3) — Seedance 3.0 n8n node
+- [Seedance-3-API](https://github.com/Anil-matcha/Seedance-3-API) — Seedance 3.0 SDK and guide
